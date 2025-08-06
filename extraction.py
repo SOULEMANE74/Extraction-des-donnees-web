@@ -53,8 +53,3 @@ for nom in produit_dict.keys():
 print(produit_dict)
 
 
-    
-
-
-
-    
